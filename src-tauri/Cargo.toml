@@ -1,6 +1,6 @@
 [package]
 name = "inmem-memo"
-version = "1.4.6"
+version = "1.4.7"
 description = "Ultra-Fast In-Memory Scratchpad Memo App"
 authors = ["Antigravity"]
 edition = "2021"
